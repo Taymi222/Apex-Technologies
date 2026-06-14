@@ -4,7 +4,8 @@ import Navbar from './components/layouts/Navbar';
 import Home from './components/pages/Home';
 import Service from './components/pages/ServicePage';
 import About from './components/pages/About.jsx';
-import Contact from './components/sections/Contact';
+// import Contact from './components/sections/Contact';
+import ContactPage from './components/Pages/ContactPage.jsx';
 import FAQ from './components/sections/FAQ';
 
 function ScrollToHash() {
@@ -38,7 +39,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Service />} />
           <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/contact" element={<ContactPage />} />
           <Route path="/faq" element={<FAQ />} />
       </Routes>
     </Router>

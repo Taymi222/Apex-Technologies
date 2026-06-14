@@ -20,7 +20,7 @@ export default function Footer() {
 
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 bg-white text-[#1E60E2] font-bold px-8 py-4 rounded-full hover:bg-blue-50 transition-colors duration-200 shadow-md"
+            className="inline-flex items-center gap-2 bg-white text-[#3E99DE] font-bold px-8 py-4 rounded-full hover:bg-[] transition-colors duration-200 shadow-md"
             style={{ fontSize: "clamp(0.875rem, 1.4vw, 1rem)" }}
           >
             Schedule a Call <span>↗</span>

@@ -1,41 +1,78 @@
 import { ChevronDown } from "lucide-react";
-import heroBg from "../../assets/hero.PNG";
-
+import { useNavigate } from "react-router-dom";
+import heroBg from "../../assets/hero1.png";
 
 export default function HeroSection() {
+  const navigate = useNavigate();
+
   const scrollToSection = (id) => {
     const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth" });  
+
+    if (el) {
+      el.scrollIntoView({
+        behavior: "smooth",
+      });
+    }
   };
 
   return (
     <section
       id="home"
-      className="relative w-full overflow-hidden"
-      style={{
-        marginTop: "72px",               /* matches navbar h-[72px] exactly */
-        height: "calc(100vh - 72px)",    /* fills remaining screen perfectly */
-      }}
+      className="
+        relative
+        w-full
+        overflow-hidden
+        mt-[72px]
+        h-[calc(100vh-72px)]
+      "
     >
       {/* Background Image */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat blur-sm"
-        style={{ backgroundImage: `url(${heroBg})` }}
+      <img
+        src={heroBg}
+        alt="ApexTech Hero"
+        className="
+          absolute
+          inset-0
+          w-full
+          h-full
+          object-cover
+          
+        "
       />
 
-   
-      <div className="absolute inset-0 bg-black/55" />
+      {/* Overlay */}
+      <div className="absolute inset-0 bg-black/65" />
 
-      {/* Content — vertically + horizontally centered */}
-      <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-4 sm:px-6 lg:px-8">
+      {/* Content */}
+      <div
+        className="
+          relative
+          z-10
+          h-full
+          flex
+          flex-col
+          items-center
+          justify-center
+          text-center
+          px-4
+          sm:px-6
+          lg:px-8
+        "
+      >
         <div className="w-full max-w-4xl mx-auto flex flex-col items-center">
 
           {/* Heading */}
           <h1
-            className="font-bold font-weight-800 uppercase text-white mb-3 leading-[1.08] tracking-tight font-playfair "
-            style={{
-              fontSize: "clamp(2.5rem, 5vw, 5rem)",//i'll atill spread this with the font
-            }}
+            className="
+              font-playfair
+              font-bold
+              uppercase
+              text-white
+              mb-4
+              leading-[1.08]
+              tracking-tight
+              text-[clamp(2.5rem,5vw,5rem)]
+            "
           >
             Smart IT Solutions,
             <br />
@@ -46,37 +83,63 @@ export default function HeroSection() {
 
           {/* Subtitle */}
           <p
-            className="text-white/80 max-w-2xl leading-relaxed mb-8"
-            style={{ fontSize: "clamp(0.95rem, 1.8vw, 1.2rem)" }}
+            className="
+              text-white/80
+              max-w-2xl
+              leading-relaxed
+              mb-8
+              text-[clamp(0.95rem,1.8vw,1.2rem)]
+            "
           >
-            We partner with businesses to optimize technology, manage risk, and
-            build resilient IT infrastructure, from consulting to full-scale
-            managed solutions.
+            We partner with businesses to optimize technology,
+            manage risk, and build resilient IT infrastructure,
+            from consulting to full-scale managed solutions.
           </p>
 
-          {/* CTAs */}
+          {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-center gap-4">
 
-            {/* Left — white */}
+            {/* Consultation Button */}
             <button
               onClick={() => scrollToSection("contact")}
-              className="bg-white hover:bg-[#3E99DE] text-[#1E60E2] hover:text-white font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-[1.03] whitespace-nowrap"
-              style={{
-                fontSize: "clamp(0.875rem, 1.4vw, 1rem)",
-                padding: "clamp(0.75rem, 1.5vw, 1rem) clamp(1.8rem, 3.5vw, 2.5rem)",
-              }}
+              className="
+                bg-white
+                hover:bg-[#3E99DE]
+                text-[#3E99DE]
+                hover:text-white
+                font-bold
+                rounded-full
+                shadow-lg
+                hover:shadow-xl
+                transition-all
+                duration-200
+                hover:scale-[1.03]
+                whitespace-nowrap
+                px-8
+                py-4
+              "
             >
               Request a Consultation
             </button>
 
-            {/* Right — blue */}
+            {/* Services Page Button */}
             <button
-              onClick={() => scrollToSection("services")}
-              className="bg-[#3E99DE] hover:bg-[#1e3a5f] text-white font-bold rounded-full shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-[1.03] whitespace-nowrap"
-              style={{
-                fontSize: "clamp(0.875rem, 1.4vw, 1rem)",
-                padding: "clamp(0.75rem, 1.5vw, 1rem) clamp(1.8rem, 3.5vw, 2.5rem)",
-              }}
+              onClick={() => navigate("/services")}
+              className="
+                bg-[#3E99DE]
+                hover:bg-[#1e3a5f]
+                text-white
+                font-bold
+                rounded-full
+                shadow-lg
+                hover:shadow-xl
+                transition-all
+                duration-200
+                hover:scale-[1.03]
+                whitespace-nowrap
+                px-8
+                py-4
+              "
             >
               Our Services
             </button>
@@ -85,20 +148,28 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Scroll chevron */}
-      <div className="absolute bottom-3.5 left-1/2 -translate-x-1/2 z-10">
-          <button
-            onClick={() => scrollToSection("services")}
-            aria-label="Scroll down"
-            className="group"
-          >
-            <ChevronDown
-              size={40}
-              strokeWidth={4}
-              className="text-white animate-bounce"//this should be clickable and lead to a page maybe services.jsx
-            />
-          </button>
-        </div>
+      {/* Scroll Indicator */}
+      <div
+        className="
+          absolute
+          bottom-4
+          left-1/2
+          -translate-x-1/2
+          z-10
+        "
+      >
+        <button
+          onClick={() => scrollToSection("about")}
+          aria-label="Scroll down"
+          className="group"
+        >
+          <ChevronDown
+            size={40}
+            strokeWidth={4}
+            className="text-white animate-bounce"
+          />
+        </button>
+      </div>
     </section>
   );
 }

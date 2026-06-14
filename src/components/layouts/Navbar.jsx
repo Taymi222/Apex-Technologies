@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import logo from '../../assets/logo.png';
 
 export default function Navbar() {
@@ -40,13 +40,23 @@ export default function Navbar() {
                     <div className="hidden md:flex gap-8 ">
                         {links.map(function (item) {
                             return (
-                                <Link
+                                <NavLink
                                     key={item.text}
                                     to={item.link}
-                                    className="text-slate-600 hover:text-blue-600 font-medium"
+                                    className={({ isActive }) =>
+                                        `
+                                        font-medium
+                                        transition-colors
+                                        ${
+                                            isActive
+                                            ? "text-[#3E99DE]"
+                                            : "text-slate-600 hover:text-[#3E99DE]"
+                                        }
+                                        `
+                                    }
                                 >
                                     {item.text}
-                                </Link>
+                                </NavLink>
                             );
                         })}
                     </div>
