@@ -1,7 +1,7 @@
 export default function AboutHow() {
   return (
-    <section className="bg-[#f7fafc] py-20 px-6">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <section className="bg-[#f7fafc] py-16 px-6">
+      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
 
         {/* Left Visual Card */}
         <div className="flex justify-center lg:justify-start">
@@ -11,7 +11,7 @@ export default function AboutHow() {
               w-full
               max-w-[500px]
               h-[500px]
-              bg-[#3E99DE]
+              bg-[#1e3a5f]
               rounded-tl-[180px]
               rounded-tr-[28px]
               rounded-br-[28px]
@@ -24,30 +24,28 @@ export default function AboutHow() {
           >
             <div className="text-center px-8">
 
+
               <h3
                 className="
+                  font-playfair
                   text-white
                   font-bold
-                  text-5xl
-                  mb-4
+                  text-4xl
+                  leading-tight
+                  mt-4
+                  mb-8
                 "
               >
-                Innovation
+                Technology Solutions
+                <br />
+                That Drive Results
               </h3>
 
-              <p
-                className="
-                  text-white/90
-                  text-lg
-                  leading-relaxed
-                  max-w-xs
-                  mx-auto
-                "
-              >
-                Building smarter technology solutions that
-                help businesses adapt, scale, and thrive in
-                an increasingly digital world.
-              </p>
+              <div className="space-y-4 text-white/90 text-lg">
+                <p>✓ Strategic Consulting</p>
+                <p>✓ Technical Solutions</p>
+                <p>✓ Managed IT Services</p>
+              </div>
 
             </div>
           </div>
@@ -59,22 +57,24 @@ export default function AboutHow() {
 
           <h2
             className="
-              text-slate-900
+              font-playfair
+              text-[#3E99DE]
               font-bold
               leading-tight
-              mb-8
-              text-[clamp(2rem,4vw,3.5rem)]
+              mt-3
+              mb-6
+              text-[clamp(1rem,2.8vw,3.5rem)]
             "
           >
-            How We Create Value
+            Our Approach to Technology Excellence
           </h2>
 
           <p
             className="
               text-slate-600
-              text-xl
+              text-lg
               leading-relaxed
-              mb-10
+              mb-6
             "
           >
             At ApexTech, we help organizations leverage
@@ -82,53 +82,41 @@ export default function AboutHow() {
             strategic consulting, technical solutions, and
             managed IT services, we design systems that
             improve efficiency, strengthen security, and
-            support long-term business growth.
+            support sustainable business growth.
           </p>
-
-          <h3
-            className="
-              text-slate-900
-              font-bold
-              mb-6
-              text-[clamp(1.4rem,2vw,2rem)]
-            "
-          >
-            Technology That Works for Business
-          </h3>
 
           <p
             className="
               text-slate-600
               text-lg
               leading-relaxed
-              mb-10
+              mb-8
             "
           >
-            Success isn't defined by technology alone —
-            it's defined by the outcomes it creates. We
-            focus on building reliable, scalable, and
-            practical solutions that help businesses
-            operate confidently, adapt to change, and
-            achieve measurable results.
+            We believe technology should do more than support
+            daily operations—it should create opportunities.
+            That's why every solution we deliver is tailored
+            to business goals, built for scalability, and
+            designed to generate measurable value.
           </p>
 
-          {/* Value Statement */}
-          <div className="border-l-4 border-[#3E99DE] pl-6">
+          <div className="border-l-4 border-[#3E99DE] pl-4">
 
-            <h4
+            <h3
               className="
                 text-[#3E99DE]
                 font-bold
-                text-3xl
+                text-xl
                 mb-2
               "
             >
-              Excellence
-            </h4>
+              Excellence Through Partnership
+            </h3>
 
             <p className="text-slate-500 leading-relaxed">
-              Driven by quality, innovation, and continuous
-              improvement in every solution we deliver.
+              We work closely with our clients to understand
+              their challenges, align technology with strategy,
+              and deliver solutions that create lasting impact.
             </p>
 
           </div>

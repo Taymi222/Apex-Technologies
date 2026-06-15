@@ -4,8 +4,8 @@ import About2 from "../../../assets/about/about2.png";
 
 export default function AboutDetails() {
   return (
-    <section className="bg-[#ffffff] py-24 px-6">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <section className="bg-[#ffffff] py-18 px-6">
+      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-9 lg:gap-12 items-center">
 
         {/* Left Content */}
         <div>
@@ -17,7 +17,8 @@ export default function AboutDetails() {
               text-[#3E99DE]
               leading-tight
               mb-8
-              text-[clamp(1.5rem,4vw,4rem)]
+              uppercase
+              text-[clamp(1rem,2.8vw,3.5rem)]
             "
           >
             Decades Of Technology Expertise In Business
@@ -28,7 +29,7 @@ export default function AboutDetails() {
               text-slate-600
               leading-relaxed
               text-xl
-              mb-10
+              mb-9
             "
           >
             At ApexTech, we combine technical expertise,
@@ -45,12 +46,12 @@ export default function AboutDetails() {
             className="
               border-l-4
               border-[#3E99DE]
-              pl-8
+              pl-6
             "
           >
             <p
               className="
-                italic
+                
                 text-slate-500
                 leading-relaxed
                 text-xl
@@ -76,7 +77,7 @@ export default function AboutDetails() {
             alt="ApexTech Team"
             className="
               w-full
-              h-[560px]
+              h-[550px]
               object-cover
               rounded-[24px]
               shadow-lg
@@ -88,3 +89,7 @@ export default function AboutDetails() {
     </section>
   );
 }
+
+
+
+

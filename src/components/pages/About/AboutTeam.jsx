@@ -1,66 +1,106 @@
+import consultant from "../../../assets/about/consultant.png";
+import engineer from "../../../assets/about/engineer.png";
+import analyst from "../../../assets/about/analyst.png";
+
 const team = [
   {
-    name: "Apex Staff",
     role: "IT Infrastructure Engineer",
     bio: "Highly trained and certified in network architecture, server management, and cloud deployments.",
-    img: null,
+    img: engineer,
   },
   {
-    name: "Apex Staff",
     role: "Cybersecurity Analyst",
     bio: "Specializing in threat detection, penetration testing, and enterprise security compliance.",
-    img: null,
+    img: analyst,
   },
   {
-    name: "Apex Staff",
     role: "IT Consultant",
     bio: "Ensuring all projects align with client goals, industry best practices, and technology standards.",
-    img: null,
+    img: consultant,
   },
 ];
 
-function TeamCard({ name, role, bio, img }) {
+function TeamCard({ role, bio, img }) {
   return (
-    <div className="bg-[#f0f2f5] rounded-2xl px-8 py-10 flex flex-col items-center text-center hover:shadow-md transition-shadow duration-300">
-      
-      {/* Photo */}
-      <div className="w-24 h-24 rounded-full overflow-hidden bg-[#ddeeff] mb-6 ring-4 ring-white shadow-md flex items-center justify-center">
-        {img ? (
-          <img src={img} alt={name} className="w-full h-full object-cover" />
-        ) : (
-          <svg viewBox="0 0 48 48" fill="none" className="w-10 h-10">
-            <circle cx="24" cy="18" r="8" fill="#3E99DE" opacity="0.4" />
-            <path d="M8 40c0-10 32-10 32 0" fill="#3E99DE" opacity="0.4" />
-          </svg>
-        )}
-      </div>
+    <div
+      className="
+        bg-[#f7fafc]
+        rounded-2xl
+        p-8.5
+        hover:shadow-lg
+        transition-all
+        duration-300
+      "
+    >
+      {/* Image */}
+      <img
+        src={img}
+        alt={role}
+       className="w-full h-72 object-cover object-top rounded-xl "/>
 
-      <h3 className="font-bold text-slate-900 text-lg mb-1">{name}</h3>
-      <p className="text-[#3E99DE] font-semibold text-sm mb-4">{role}</p>
-      <p className="text-slate-500 text-sm leading-relaxed">{bio}</p>
+      {/* Content */}
+      <div className="text-center">
+        <h3
+          className="
+            text-2xl
+            font-bold
+            text-slate-900
+            mb-3
+            font-playfair
+          "
+        >
+          {role}
+        </h3>
+
+        <p
+          className="
+            text-slate-500
+            leading-relaxed
+          "
+        >
+          {bio}
+        </p>
+      </div>
     </div>
   );
 }
 
 export default function AboutTeam() {
   return (
-    <section className="bg-white py-20 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-6xl mx-auto">
-        <h2
-          className="text-center font-extrabold text-[#1a2e9e] mb-14"
-          style={{
-            fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)",
-            fontFamily: "'Georgia', 'Times New Roman', serif",
-          }}
-        >
-          Meet Our Team
-        </h2>
+    <section className="bg-white py-10 px-6">
+      <div className="max-w-7xl mx-auto">
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {team.map((member, i) => (
-            <TeamCard key={i} {...member} />
+        {/* Heading */}
+        <div className="text-center mb-14">
+          
+
+          <h2
+            className="
+              font-playfair
+              font-bold
+              text-[#3E99DE]
+              text-4xl
+              mt-3
+              uppercase
+              
+            "
+          >
+            The Professionals Behind ApexTech
+          </h2>
+        </div>
+
+        {/* Team Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {team.map((member, index) => (
+            <TeamCard
+              key={index}
+              role={member.role}
+              bio={member.bio}
+              img={member.img}
+            />
           ))}
         </div>
+
       </div>
     </section>
   );

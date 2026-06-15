@@ -160,7 +160,7 @@ export default function ContactForm() {
         {/* Message */}
         <div>
           <label className="block text-sm font-medium text-slate-600 mb-2">
-            Project Details
+            Business Details
           </label>
 
           <textarea

@@ -101,7 +101,7 @@ export default function HeroSection() {
 
             {/* Consultation Button */}
             <button
-              onClick={() => scrollToSection("contact")}
+              onClick={() => navigate("/contact")}
               className="
                 bg-white
                 hover:bg-[#3E99DE]

@@ -1,4 +1,4 @@
-import React from "react";
+
 
 const servicePillars = [
   {
@@ -65,16 +65,12 @@ const servicePillars = [
 
 export default function ServicePillars() {
   return (
-    <section className="bg-[#f7fafc] py-20 px-4 sm:px-6 lg:px-8">
+    <section className="bg-[#f7fafc] py-15 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
         <h2
-          className="text-center font-bold text-[#3E99DE] mb-12"
-          style={{
-            fontFamily: "'Georgia', 'Times New Roman', serif",
-            fontSize: "clamp(1.6rem, 3.5vw, 2.6rem)",
-          }}
+          className="text-center text-2xl lg:text-4xl font-bold text-[#3E99DE] mb-12 font-playfair text-[clamp(1.6rem, 3.5vw, 2.6rem)]"
         >
           Integrated Capabilities: Our Three Strategic Pillars
         </h2>
@@ -88,11 +84,7 @@ export default function ServicePillars() {
             >
               {/* Pillar title */}
               <h3
-                className="font-bold text-[#3E99DE] mb-3"
-                style={{
-                  fontFamily: "'Georgia', 'Times New Roman', serif",
-                  fontSize: "clamp(1.2rem, 2.5vw, 1.8rem)",
-                }}
+                className="font-bold text-3xl text-[#3E99DE] mb-3 font-playfair text-[clamp(1.2rem, 2.5vw, 1.8rem)]"
               >
                 {pillar.number}. {pillar.title}
               </h3>

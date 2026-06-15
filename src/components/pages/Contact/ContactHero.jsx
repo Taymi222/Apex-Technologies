@@ -2,62 +2,57 @@ import ContactBg from "../../../assets/contact1.png";
 
 export default function ContactHero() {
   return (
-    <section className="relative h-[65vh] min-h-[500px] flex items-center justify-center overflow-hidden">
-
-      {/* Background Image */}
-      <img
-        src={ContactBg}
-        alt="Contact ApexTech"
-        className="absolute inset-0 w-full h-full object-cover"
+    <section
+      className="
+        relative
+        h-[70vh]
+        flex
+        items-center
+        justify-center
+        text-center
+        overflow-hidden
+      "
+    >
+      {/* Background */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{
+          backgroundImage: `url(${ContactBg})`,
+        }}
       />
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-[#1e3a5f]/75" />
+     <div className="absolute inset-0 bg-black/53" />
 
       {/* Content */}
-      <div className="relative z-10 max-w-4xl mx-auto px-6 text-center text-white">
-
-        <span
-          className="
-            uppercase
-            tracking-[0.4em]
-            text-sm
-            font-medium
-            text-white/80
-          "
-        >
-          Contact Us
-        </span>
+      <div className="relative z-10 px-6 max-w-4xl mx-auto">
 
         <h1
           className="
-            mt-6
-            mb-6
             font-playfair
             font-bold
+            text-white
             leading-tight
-            text-[clamp(2.5rem,5vw,4.5rem)]
+            mt-4
+            mb-4
+            text-[clamp(2.5rem,5vw,5rem)]
           "
         >
-          Let's Talk About Your
-          <br />
-          Technology Goals
+          Contact Us
         </h1>
 
         <p
           className="
-            text-lg
-            md:text-xl
             text-white/90
             leading-relaxed
-            max-w-3xl
             mx-auto
+            max-w-3xl
+            text-[clamp(1rem,1.8vw,1.25rem)]
           "
         >
           Whether you need strategic IT consulting, technical
           solutions, or ongoing support, our team is ready to
-          help. Tell us about your project and we'll get back
-          to you within 48 hours.
+          help.
         </p>
 
       </div>

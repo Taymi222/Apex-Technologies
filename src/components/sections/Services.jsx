@@ -94,7 +94,7 @@ export default function Services() {
 
                 {/* CTA */}
                 <button
-                  className="
+                className="
                 inline-flex
                 items-center
                 gap-2
@@ -104,16 +104,16 @@ export default function Services() {
                 hover:gap-3
               "
                 >
-                  Learn More
+                  Learn more
                   <ArrowRight size={18} />
                 </button>
               </div>
             );
           })}
         </div>
-        {/* View All Services Button */}
         <div className="flex justify-center mt-12">
-          <button
+          <Link
+            to="/services"
             className="
             inline-flex
             items-center
@@ -128,14 +128,11 @@ export default function Services() {
             shadow-lg
             transition-all
             duration-300
-
           "
           >
-            <Link to="/services">
-              <Grid2x2 size={20} />
+              <Grid2x2 size={18} />
               View All Services
-            </Link>
-          </button>
+          </Link>
         </div>
       </div>
     </section>

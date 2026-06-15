@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Contact() {
 return ( <section
    id="contact"
@@ -17,16 +19,16 @@ return ( <section
         text-[clamp(1.8rem,4vw,3.2rem)]
       "
     >
-      Ready to Transform Your Technology?
+      Ready to Transform Your Business?
     </h2>
 
     {/* CTA Button */}
-    <a
-      href="#contact-us"
+    <button
+      
       className="
         inline-block
-        bg-white
-        text-[#1e3a5f]
+        bg-[#f7fafc]
+        text-[#3E99DE]
         font-bold
         px-10
         py-4
@@ -41,8 +43,11 @@ return ( <section
         text-base
       "
     >
-      Request a Consultation
-    </a>
+       <Link to="/contact">
+       Request a Consultation
+       </Link>
+      
+    </button>
   </div>
 </section>
 

@@ -15,13 +15,12 @@ export default function Footer() {
               fontFamily: "playfair",
             }}
           >
-           Ready to Transform Your Technology?
+           Ready to Transform Your Business?
           </h2>
 
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 bg-white text-[#3E99DE] font-bold px-8 py-4 rounded-full hover:bg-[] transition-colors duration-200 shadow-md"
-            style={{ fontSize: "clamp(0.875rem, 1.4vw, 1rem)" }}
+            className="inline-flex items-center gap-2 bg-white text-[#3E99DE] font-bold px-8 py-4 rounded-full hover:scale-[1.05] transition-colors duration-200 shadow-md text-[clamp(0.875rem, 1.4vw, 1rem)]"         
           >
             Schedule a Call <span>↗</span>
           </Link>
@@ -86,10 +85,10 @@ export default function Footer() {
                 Contact
               </h3>
               <ul className="space-y-3 text-slate-500 text-sm">
-                <li>info@apextech.com</li>
-                <li>+234 800 000 0000</li>
-                <li>Lagos, Nigeria</li>
-              </ul>
+                <li>apextechnologies444@gmail.com</li>
+                <li>+234 807 896 8807</li>
+              <li>Lagos, Nigeria</li>
+            </ul>
             </div>
           </div>
 

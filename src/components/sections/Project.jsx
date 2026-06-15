@@ -1,3 +1,8 @@
+import cloudBG from '../../assets/cloud.jpg';
+import cybersecurity from '../../assets/CyberSecurity.png';
+import managedit from '../../assets/ItServices.jpg';
+import infrastructure from '../../assets/infrastructure.png';
+
 import { ArrowRight, Grid2x2 } from "lucide-react";
 
 export default function CaseStudies() {
@@ -6,44 +11,40 @@ export default function CaseStudies() {
       title: "Cloud Migration Strategy",
       description:
         "Helped a logistics company migrate to AWS and reduce downtime.",
-      image:
-        "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+      image:cloudBG,
     },
     {
       title: "Cybersecurity Assessment",
       description:
         "Strengthened security posture and mitigated critical risks.",
-      image:
-        "https://images.unsplash.com/photo-1563986768609-322da13575f3",
+      image:cybersecurity,
     },
     {
       title: "Managed IT Services",
       description:
         "Improved uptime and streamlined support operations.",
-      image:
-        "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
-    },
+      image: managedit,
+      },
     {
       title: "Infrastructure Modernization",
       description:
         "Modernized legacy systems and improved scalability.",
-      image:
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+      image:infrastructure,
     },
   ];
 
   return (
     <div id="projects" className="scroll-mt-20">
       {/* Cards Section with Light Background */}
-      <section className="bg-[#f7fafc] py-24 px-6">
+      <section className="bg-[#ffffff] py-16 px-6">
         <div className="max-w-7xl mx-auto">
           {/* Project Cards */}
           <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
             {projects.map((project, index) => (
-              <div
+             <div
                 key={index}
                 className="
-                  bg-white
+                  bg-[#f7fafc]
                   rounded-2xl
                   overflow-hidden
                   shadow-sm
@@ -51,16 +52,19 @@ export default function CaseStudies() {
                   transition-all
                   duration-300
                   hover:-translate-y-2
+                  flex
+                  flex-col
+                  h-full
                 "
-              >
+                >
                 <img
                   src={project.image}
                   alt={project.title}
                   className="w-full h-48 object-cover"
                 />
 
-                <div className="p-6">
-                  <h3 className="font-bold text-xl text-slate-900 mb-3">
+               <div className="p-6 flex flex-col flex-grow">
+                  <h3 className="font-bold text-xl text-slate-900 mb-3 font-playfair">
                     {project.title}
                   </h3>
 
@@ -68,17 +72,7 @@ export default function CaseStudies() {
                     {project.description}
                   </p>
 
-                  <button
-                    className="
-                      inline-flex
-                      items-center
-                      gap-2
-                      text-[#3E99DE]
-                      font-semibold
-                      hover:gap-3
-                      transition-all
-                    "
-                  >
+                  <button className="mt-auto inline-flex items-center gap-2 text-[#3E99DE] font-semibold hover:gap-3 transition-all">
                     Read Case Study
                     <ArrowRight size={16} />
                   </button>

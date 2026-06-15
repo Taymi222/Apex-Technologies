@@ -1,21 +1,19 @@
+import { Link } from "react-router-dom";
 import aboutImg from "../../assets/aboutt.png";
+import SlideLeft from "../animations/SlideLeft";
+import SlideRight from "../animations/SlideRight";
 
 export default function AboutSection() {
-  const scrollToSection = (id) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
-
   return (
-    <section id="about" className="py-20 bg-white">
+    <section id="about" className="py-15 bg-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 ">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-12 items-center">
 
-          {/* Left Column - Content */}
-          <div className="flex flex-col justify-center">
-            <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-[#3E99DE] leading-tight mb-8 mt-0 tracking-tight max-w-lg font-playfair">
-              Apex Tech IT Solutions &amp; Consulting
-            </h2>
+          <SlideLeft>
+            <div className="flex flex-col justify-center">
+              <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-[#3E99DE] leading-tight mb-8 mt-0 tracking-tight max-w-lg font-playfair">
+                Apex Tech IT Solutions &amp; Consulting
+              </h2>
 
             <p className="text-slate-600 leading-relaxed text-[1.05rem] mb-6">
               Apex Tech is a leading provider of innovative and reliable IT solutions for
@@ -33,19 +31,21 @@ export default function AboutSection() {
             </p>
 
             <div>
-              <button
-                onClick={() => scrollToSection("contact")}
+              <Link
+                to="/about"
                 className="text-[#1e3a5f] hover:text-[#3E99DE] font-bold inline-flex items-center gap-2 group transition-colors text-[1.05rem] cursor-pointer"
               >
                 Learn more about us
                 <span className="group-hover:translate-x-1.5 transition-transform duration-200 text-lg">→</span>
-              </button>
+              </Link>
             </div>
           </div>
-          
+          </SlideLeft>
 
+          
           {/* Right Column - Image */}
-          <div className="relative">
+          <div className="relative max-w-[500px] mx-auto">
+            <SlideRight>
             <div className="overflow-hidden rounded-2xl shadow-2xl border border-slate-100/80 mt-0">
               <img
                 src={aboutImg}
@@ -53,8 +53,9 @@ export default function AboutSection() {
                 className="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-500"
               />
             </div>
+            </SlideRight>
           </div>
-
+        
         </div>
       </div>
     </section>

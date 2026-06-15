@@ -60,7 +60,7 @@ return ( <section
           className="
             font-playfair
             font-semibold
-            text-slate-900
+            text-[#3E99DE]
             leading-tight
             mb-10
             text-[clamp(1rem,3vw,3rem)]

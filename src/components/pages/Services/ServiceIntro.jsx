@@ -1,14 +1,14 @@
-import servicesImg from "../../../assets/services/services2.jpg";
+import servicesImg from "../../../assets/services/services2.png";
 
 export default function ServiceIntro() {
   return (
-    <section className="bg-white py-24 px-6">
-      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+    <section className="bg-white py-18 px-6">
+      <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
 
         {/* Left Content */}
         <div>
 
-         <h2 className="text-3xl sm:text-4xl font-extrabold uppercase text-[#3E99DE] leading-tight mb-8 mt-0 tracking-tight max-w-lg font-playfair">
+         <h2 className="text-[clamp(1rem,2.8vw,3.5rem)] font-extrabold uppercase text-[#3E99DE] leading-tight mb-8 mt-0 tracking-tight max-w-lg font-playfair">
               Strategic Consulting &amp; Solutions
             </h2>
           <p
@@ -32,13 +32,12 @@ export default function ServiceIntro() {
             className="
               border-l-4
               border-[#3E99DE]
-              pl-8
+              pl-6
               mb-10
             "
           >
             <p
               className="
-                italic
                 text-slate-500
                 leading-relaxed
                 text-xl
@@ -79,7 +78,7 @@ export default function ServiceIntro() {
             alt="ApexTech Services"
             className="
               w-full
-              h-[650px]
+              h-[500px]
               object-cover
               rounded-[24px]
               shadow-lg

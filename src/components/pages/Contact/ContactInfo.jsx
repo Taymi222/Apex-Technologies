@@ -63,7 +63,7 @@ export default function ContactInfo() {
             </h3>
 
             <p className="text-slate-600">
-              +234 XXX XXX XXXX
+              +234 705 981 3708
             </p>
           </div>
         </div>

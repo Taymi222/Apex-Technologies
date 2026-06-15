@@ -22,7 +22,7 @@ export default function ServicesHero() {
       />
 
       {/* Overlay */}
-      <div className="absolute inset-0 bg-black/55" />
+      <div className="absolute inset-0 bg-black/53" />
 
       {/* Content */}
       <div className="relative z-10 px-6">
@@ -32,6 +32,7 @@ export default function ServicesHero() {
             tracking-[0.3em]
             text-white/70
             mb-4
+            text-[clamp(0.75rem,1.55vw,1.75rem)]
           "
         >
           Our Services
@@ -45,14 +46,10 @@ export default function ServicesHero() {
             font-bold
             text-white
             leading-tight
-            text-[clamp(3rem,6vw,5.5rem)]
+            text-[clamp(1.5rem,3.7vw,3.9rem)]
           "
         >
-          Integrated Technology
-          <br />
-          Solutions for Modern
-          <br />
-          Businesses
+          Integrated Technology Solutions for Modern Businesses
         </h1>
       </div>
     </section>
