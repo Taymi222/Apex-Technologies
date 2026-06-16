@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import logo from "../../assets/logo.png";
+ import { ArrowUpRight } from "lucide-react";
+
 
 export default function Footer() {
   return (
@@ -9,11 +11,7 @@ export default function Footer() {
         {/* ── CTA ── */}
         <div className="mb-10">
           <h2
-            className="font-bold text-white mb-5"
-            style={{
-              fontSize: "clamp(1.8rem, 4vw, 3rem)",
-              fontFamily: "playfair",
-            }}
+            className="font-bold text-white mb-5 text-[clamp(1.8rem,4vw,3rem)] font-playfair"
           >
            Ready to Transform Your Business?
           </h2>
@@ -22,7 +20,7 @@ export default function Footer() {
             to="/contact"
             className="inline-flex items-center gap-2 bg-white text-[#3E99DE] font-bold px-8 py-4 rounded-full hover:scale-[1.05] transition-colors duration-200 shadow-md text-[clamp(0.875rem, 1.4vw, 1rem)]"         
           >
-            Schedule a Call <span>↗</span>
+            Schedule a Call <ArrowUpRight size={20} />
           </Link>
         </div>
 

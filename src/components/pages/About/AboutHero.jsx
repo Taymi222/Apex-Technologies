@@ -32,9 +32,9 @@ export default function ServicesHero() {
             tracking-[0.3em]
             text-white/70
             mb-4
-            text-[clamp(0.75rem,1.55vw,1.75rem)]
+            text-[clamp(1.2rem,3vw,3rem)]
           "
-        >
+        > 
           About Us
         </p>
 
@@ -47,7 +47,7 @@ export default function ServicesHero() {
             font-bold
             text-white
             leading-tight
-            text-[clamp(1.5rem,3.7vw,3.9rem)]
+            text-[clamp(2.5rem,5vw,5rem)]
           "
         >
         

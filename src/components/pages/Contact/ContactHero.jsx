@@ -47,7 +47,7 @@ export default function ContactHero() {
             leading-relaxed
             mx-auto
             max-w-3xl
-            text-[clamp(1rem,1.8vw,1.25rem)]
+            text-2xl
           "
         >
           Whether you need strategic IT consulting, technical

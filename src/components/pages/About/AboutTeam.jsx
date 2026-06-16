@@ -1,6 +1,7 @@
 import consultant from "../../../assets/about/consultant.png";
 import engineer from "../../../assets/about/engineer.png";
 import analyst from "../../../assets/about/analyst.png";
+import FadeUp from "../../animations/FadeUp";
 
 const team = [
   {
@@ -90,6 +91,7 @@ export default function AboutTeam() {
         </div>
 
         {/* Team Grid */}
+        <FadeUp>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {team.map((member, index) => (
             <TeamCard
@@ -100,7 +102,7 @@ export default function AboutTeam() {
             />
           ))}
         </div>
-
+        </FadeUp>
       </div>
     </section>
   );

@@ -70,7 +70,7 @@ export default function ServicePillars() {
 
         {/* Heading */}
         <h2
-          className="text-center text-2xl lg:text-4xl font-bold text-[#3E99DE] mb-12 font-playfair text-[clamp(1.6rem, 3.5vw, 2.6rem)]"
+          className="uppercase text-center text-3xl lg:text-4xl font-bold text-[#3E99DE] mb-12 font-playfair text-[clamp(1.6rem, 3.5vw, 2.6rem)]"
         >
           Integrated Capabilities: Our Three Strategic Pillars
         </h2>
@@ -80,7 +80,7 @@ export default function ServicePillars() {
           {servicePillars.map((pillar) => (
             <div
               key={pillar.number}
-              className="bg-white rounded-2xl p-8 sm:p-10 shadow-sm border border-gray-100"
+              className="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100"
             >
               {/* Pillar title */}
               <h3
@@ -104,7 +104,7 @@ export default function ServicePillars() {
                     key={card.title}
                     className="bg-[#f8fafc] rounded-xl p-6 border border-slate-100 hover:shadow-md transition-shadow duration-300"
                   >
-                    <h4 className="font-bold text-slate-800 text-[15px] mb-4">
+                    <h4 className="font-playfair font-bold text-slate-800 text-[15px] mb-4">
                       {card.title}
                     </h4>
                     <ul className="space-y-2">

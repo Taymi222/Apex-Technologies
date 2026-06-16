@@ -18,7 +18,7 @@ export default function AboutDetails() {
               leading-tight
               mb-8
               uppercase
-              text-[clamp(1rem,2.8vw,3.5rem)]
+              text-4xl
             "
           >
             Decades Of Technology Expertise In Business

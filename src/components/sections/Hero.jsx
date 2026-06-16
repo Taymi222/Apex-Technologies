@@ -1,6 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import heroBg from "../../assets/hero1.png";
+import { motion } from "framer-motion";
 
 export default function HeroSection() {
   const navigate = useNavigate();
@@ -62,42 +63,42 @@ export default function HeroSection() {
         <div className="w-full max-w-4xl mx-auto flex flex-col items-center">
 
           {/* Heading */}
-          <h1
-            className="
-              font-playfair
-              font-bold
-              uppercase
-              text-white
-              mb-4
-              leading-[1.08]
-              tracking-tight
-              text-[clamp(2.5rem,5vw,5rem)]
-            "
+          <motion.h1
+            className="font-playfair font-bold uppercase text-white mb-4 leading-[1.08] tracking-tight text-[clamp(2.5rem,5vw,5rem)]"
+
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8}}
           >
             Smart IT Solutions,
             <br />
             Expert Consulting,
             <br />
             and Managed Services
-          </h1>
+          </motion.h1>
 
           {/* Subtitle */}
-          <p
-            className="
-              text-white/80
-              max-w-2xl
-              leading-relaxed
-              mb-8
-              text-[clamp(0.95rem,1.8vw,1.2rem)]
-            "
+          <motion.p
+            className="text-white/80 max-w-2xl leading-relaxed mb-8 text-[clamp(0.95rem,1.8vw,1.2rem)]"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+            duration: 0.5,
+            delay: 0.25,
+            }}
           >
             We partner with businesses to optimize technology,
             manage risk, and build resilient IT infrastructure,
             from consulting to full-scale managed solutions.
-          </p>
+          </motion.p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center gap-4">
+          <motion.div className="flex flex-col sm:flex-row items-center gap-4"
+          
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.35 }}
+          >
 
             {/* Consultation Button */}
             <button
@@ -144,7 +145,7 @@ export default function HeroSection() {
               Our Services
             </button>
 
-          </div>
+          </motion.div>
         </div>
       </div>
 

@@ -1,10 +1,14 @@
+import SlideLeft from "../../animations/SlideLeft";
+import SlideRight from "../../animations/SlideRight";
+
 export default function AboutHow() {
   return (
     <section className="bg-[#f7fafc] py-16 px-6">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
 
         {/* Left Visual Card */}
-        <div className="flex justify-center lg:justify-start">
+        <SlideLeft>
+        <div className="order-2 lg:order-1 flex justify-center lg:justify-start">
 
           <div
             className="
@@ -22,6 +26,7 @@ export default function AboutHow() {
               justify-center
             "
           >
+            
             <div className="text-center px-8">
 
 
@@ -51,9 +56,11 @@ export default function AboutHow() {
           </div>
 
         </div>
+        </SlideLeft>
 
         {/* Right Content */}
-        <div>
+        <SlideRight>
+        <div className="order-1 lg:order-2"> 
 
           <h2
             className="
@@ -63,12 +70,13 @@ export default function AboutHow() {
               leading-tight
               mt-3
               mb-6
-              text-[clamp(1rem,2.8vw,3.5rem)]
+              text-4xl
+              uppercase
             "
           >
             Our Approach to Technology Excellence
           </h2>
-
+ 
           <p
             className="
               text-slate-600
@@ -122,7 +130,7 @@ export default function AboutHow() {
           </div>
 
         </div>
-
+        </SlideRight>
       </div>
     </section>
   );

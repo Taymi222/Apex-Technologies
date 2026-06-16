@@ -62,8 +62,8 @@ return ( <section
             font-semibold
             text-[#3E99DE]
             leading-tight
-            mb-10
-            text-[clamp(1rem,3vw,3rem)]
+            mb-6
+            text-[clamp(1.89rem,2.89vw,3.89rem)]
           "
         >
           Frequently Asked Questions
