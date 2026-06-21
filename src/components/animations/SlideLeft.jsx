@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+//i should include on scroll
 
 export default function SlideLeft({ children }) {
   return (

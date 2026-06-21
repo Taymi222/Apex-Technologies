@@ -1,16 +1,20 @@
 import servicesImg from "../../../assets/services/services2.png";
+import SlideLeft from "../../animations/SlideLeft";
+import SlideRight from "../../animations/SlideRight";
 
 export default function ServiceIntro() {
   return (
     <section className="bg-white py-18 px-6">
+    
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
 
         {/* Left Content */}
+        <SlideLeft>
         <div>
 
          <h2 className="text-[clamp(1rem,2.8vw,3.5rem)] font-extrabold uppercase text-[#3E99DE] leading-tight mb-8 mt-0 tracking-tight max-w-lg font-playfair">
               Strategic Consulting &amp; Solutions
-            </h2>
+          </h2>
           <p
             className="
               text-slate-600
@@ -70,8 +74,10 @@ export default function ServiceIntro() {
           </button>
 
         </div>
+        </SlideLeft>
 
         {/* Right Image */}
+        <SlideRight>
         <div>
           <img
             src={servicesImg}
@@ -85,6 +91,7 @@ export default function ServiceIntro() {
             "
           />
         </div>
+        </SlideRight>
 
       </div>
     </section>

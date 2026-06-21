@@ -1,8 +1,7 @@
-
-
+import FadeUp from "../../animations/FadeUp";
 const servicePillars = [
   {
-    number: "01",
+    id: "01",
     title: "IT Consulting & Advisory",
     description:
       "We help organizations make smarter technology decisions through strategic planning, governance, risk management, and digital transformation initiatives.",
@@ -22,7 +21,7 @@ const servicePillars = [
     ],
   },
   {
-    number: "02",
+    id: "02",
     title: "Technical & IT Solutions",
     description:
       "Our team designs and implements scalable technology solutions that improve operational performance, security, and long-term business growth.",
@@ -42,7 +41,7 @@ const servicePillars = [
     ],
   },
   {
-    number: "03",
+    id: "03",
     title: "IT Services",
     description:
       "Our managed services keep your systems secure, reliable, and available through proactive support, monitoring, and administration.",
@@ -69,25 +68,31 @@ export default function ServicePillars() {
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
+        <FadeUp>
         <h2
           className="uppercase text-center text-3xl lg:text-4xl font-bold text-[#3E99DE] mb-12 font-playfair text-[clamp(1.6rem, 3.5vw, 2.6rem)]"
         >
           Integrated Capabilities: Our Three Strategic Pillars
         </h2>
+        </FadeUp>
 
         {/* Pillars stacked */}
+        
         <div className="flex flex-col gap-8">
           {servicePillars.map((pillar) => (
+           
             <div
-              key={pillar.number}
+              key={pillar.id}
               className="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gray-100"
             >
               {/* Pillar title */}
+              
               <h3
                 className="font-bold text-3xl text-[#3E99DE] mb-3 font-playfair text-[clamp(1.2rem, 2.5vw, 1.8rem)]"
               >
-                {pillar.number}. {pillar.title}
+                {pillar.id}. {pillar.title}
               </h3>
+
 
               {/* Divider */}
               <div className="h-[2px] bg-[#3E99DE]/30 rounded-full mb-5" />
@@ -97,7 +102,8 @@ export default function ServicePillars() {
                 {pillar.description}
               </p>
 
-              {/* Sub-cards — 1 col → 2 col → 3 col */}
+              {/* Sub-cards */}
+              <FadeUp>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {pillar.cards.map((card) => (
                   <div
@@ -118,6 +124,7 @@ export default function ServicePillars() {
                   </div>
                 ))}
               </div>
+              </FadeUp>
             </div>
           ))}
         </div>

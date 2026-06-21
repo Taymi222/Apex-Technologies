@@ -25,7 +25,8 @@ export default function ServicesHero() {
       <div className="absolute inset-0 bg-black/53" />
 
       {/* Content */}
-      <div className="relative z-10 px-6">
+      <div 
+      className="relative z-10 px-6">
         <p
           className="
             uppercase
