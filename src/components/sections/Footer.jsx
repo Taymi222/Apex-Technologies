@@ -8,7 +8,7 @@ export default function Footer() {
     <div className="bg-[#1e3a5f] rounded-t-[40px] px-4 sm:px-6 lg:px-10 pt-12 pb-8">
       <div className="max-w-6xl mx-auto">
 
-        {/* ── CTA ── */}
+        {/* CTA */}
         <div className="mb-10">
           <h2
             className="font-bold text-white mb-5 text-[clamp(1.8rem,4vw,3rem)] font-playfair"
@@ -24,7 +24,7 @@ export default function Footer() {
           </Link>
         </div>
 
-        {/* ── Footer Card ── */}
+        {/* Footer Card  */}
         <div className="bg-white rounded-3xl px-8 sm:px-12 pt-12 pb-8 shadow-xl">
 
           {/* Grid */}

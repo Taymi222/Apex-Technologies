@@ -43,7 +43,7 @@ answer:
 },
 ];
 
-const toggleFAQ = (index) => {
+function toggleFAQ (index) {
 setOpenIndex(openIndex === index ? null : index);
 };
 

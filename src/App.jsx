@@ -7,31 +7,31 @@ import About from './components/pages/About';
 import ContactPage from './components/pages/ContactPage';
 import FAQ from './components/sections/FAQ';
 
-function ScrollToHash() {
-  const { pathname, hash } = useLocation();
+// function ScrollToHash() {
+//   const { pathname, hash } = useLocation();
 
-  useEffect(() => {
-    if (hash) {
-      const id = hash.replace('#', '');
-      const element = document.getElementById(id);
-      if (element) {
-        const timer = setTimeout(() => {
-          element.scrollIntoView({ behavior: 'smooth' });
-        }, 100);
-        return () => clearTimeout(timer);
-      }
-    } else {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  }, [pathname, hash]);
+//   // useEffect(() => {
+//   //   if (hash) {
+//   //     const id = hash.replace('#', '');
+//   //     const element = document.getElementById(id);
+//   //     if (element) {
+//   //       const timer = setTimeout(() => {
+//   //         element.scrollIntoView({ behavior: 'smooth' });
+//   //       }, 100);
+//   //       return () => clearTimeout(timer);
+//   //     }
+//   //   } else {
+//   //     window.scrollTo({ top: 0, behavior: 'smooth' });
+//   //   }
+//   // }, [pathname, hash]);
 
-  return null;
-}
+//   return null;
+// }
 
 export default function App() {
   return (
     <Router>
-      <ScrollToHash />
+      {/* <ScrollToHash /> */}
       <Navbar />
 
       <Routes>

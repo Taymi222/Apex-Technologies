@@ -68,7 +68,7 @@ export default function HeroSection() {
 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8}}
+            transition={{ duration: 0.7}}
           >
             Smart IT Solutions,
             <br />
@@ -84,7 +84,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{
             duration: 0.5,
-            delay: 0.25,
+            delay: 0.23,
             }}
           >
             We partner with businesses to optimize technology,
@@ -97,7 +97,7 @@ export default function HeroSection() {
           
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.35 }}
+            transition={{ duration: 0.8, delay: 0.28}}
           >
 
             {/* Consultation Button */}
